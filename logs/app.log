@@ -185,3 +185,75 @@ This generated password is for development use only. Your security configuration
 2026-03-20T16:01:38.010+05:30  INFO 8927 --- [spring-boot-template] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
 2026-03-20T16:01:38.019+05:30  INFO 8927 --- [spring-boot-template] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
 2026-03-20T16:01:38.027+05:30  INFO 8927 --- [spring-boot-template] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-03-20T16:18:55.347+05:30  INFO 11445 --- [spring-boot-template] [main] c.in.SpringBootTemplateApplicationTests  : Starting SpringBootTemplateApplicationTests using Java 17.0.10 with PID 11445 (started by prudhvi in /home/prudhvi/dev/spring-apps/spring-app-1)
+2026-03-20T16:18:55.352+05:30  INFO 11445 --- [spring-boot-template] [main] c.in.SpringBootTemplateApplicationTests  : The following 1 profile is active: "test"
+2026-03-20T16:18:58.059+05:30  INFO 11445 --- [spring-boot-template] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-20T16:18:58.156+05:30  INFO 11445 --- [spring-boot-template] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 57 ms. Found 0 JPA repository interfaces.
+2026-03-20T16:18:59.923+05:30  INFO 11445 --- [spring-boot-template] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-20T16:19:00.212+05:30  INFO 11445 --- [spring-boot-template] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.44.Final
+2026-03-20T16:19:00.387+05:30  INFO 11445 --- [spring-boot-template] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-03-20T16:19:01.790+05:30  INFO 11445 --- [spring-boot-template] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-20T16:19:01.957+05:30  INFO 11445 --- [spring-boot-template] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-03-20T16:19:03.220+05:30  INFO 11445 --- [spring-boot-template] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2026-03-20T16:19:03.228+05:30  INFO 11445 --- [spring-boot-template] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-03-20T16:19:03.362+05:30  WARN 11445 --- [spring-boot-template] [main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-20T16:19:03.471+05:30  INFO 11445 --- [spring-boot-template] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-03-20T16:19:04.862+05:30  INFO 11445 --- [spring-boot-template] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-20T16:19:04.881+05:30  INFO 11445 --- [spring-boot-template] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-20T16:19:05.114+05:30  WARN 11445 --- [spring-boot-template] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-20T16:19:06.031+05:30  WARN 11445 --- [spring-boot-template] [main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 5466440d-e4e0-4a07-b38d-57dd53734f65
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-03-20T16:19:06.064+05:30  INFO 11445 --- [spring-boot-template] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-03-20T16:19:07.528+05:30  INFO 11445 --- [spring-boot-template] [main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb'
+2026-03-20T16:19:07.807+05:30  INFO 11445 --- [spring-boot-template] [main] c.in.SpringBootTemplateApplicationTests  : Started SpringBootTemplateApplicationTests in 14.183 seconds (process running for 21.603)
+2026-03-20T16:19:09.256+05:30  INFO 11445 --- [spring-boot-template] [main] c.in.service.CalculatorServiceImplTest   : Add Method with Positive Numbers
+2026-03-20T16:19:09.751+05:30  INFO 11445 --- [spring-boot-template] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-03-20T16:19:09.759+05:30  INFO 11445 --- [spring-boot-template] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-03-20T16:19:09.766+05:30  INFO 11445 --- [spring-boot-template] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-03-20T16:28:09.402+05:30  INFO 13038 --- [spring-boot-template] [main] c.in.SpringBootTemplateApplicationTests  : Starting SpringBootTemplateApplicationTests using Java 17.0.10 with PID 13038 (started by prudhvi in /home/prudhvi/dev/spring-apps/spring-app-1)
+2026-03-20T16:28:09.407+05:30  INFO 13038 --- [spring-boot-template] [main] c.in.SpringBootTemplateApplicationTests  : The following 1 profile is active: "test"
+2026-03-20T16:28:11.975+05:30  INFO 13038 --- [spring-boot-template] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-20T16:28:12.089+05:30  INFO 13038 --- [spring-boot-template] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 62 ms. Found 0 JPA repository interfaces.
+2026-03-20T16:28:13.746+05:30  INFO 13038 --- [spring-boot-template] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-20T16:28:14.028+05:30  INFO 13038 --- [spring-boot-template] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.44.Final
+2026-03-20T16:28:14.197+05:30  INFO 13038 --- [spring-boot-template] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-03-20T16:28:15.543+05:30  INFO 13038 --- [spring-boot-template] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-20T16:28:15.720+05:30  INFO 13038 --- [spring-boot-template] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-03-20T16:28:17.068+05:30  INFO 13038 --- [spring-boot-template] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2026-03-20T16:28:17.075+05:30  INFO 13038 --- [spring-boot-template] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-03-20T16:28:17.207+05:30  WARN 13038 --- [spring-boot-template] [main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-20T16:28:17.326+05:30  INFO 13038 --- [spring-boot-template] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-03-20T16:28:18.794+05:30  INFO 13038 --- [spring-boot-template] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-20T16:28:18.813+05:30  INFO 13038 --- [spring-boot-template] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-20T16:28:19.314+05:30  WARN 13038 --- [spring-boot-template] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-20T16:28:20.761+05:30  INFO 13038 --- [spring-boot-template] [main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb'
+2026-03-20T16:28:21.083+05:30  WARN 13038 --- [spring-boot-template] [main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: f787b48f-6668-4827-a229-08b82bfb50a3
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-03-20T16:28:21.113+05:30  INFO 13038 --- [spring-boot-template] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-03-20T16:28:21.720+05:30  INFO 13038 --- [spring-boot-template] [main] c.in.SpringBootTemplateApplicationTests  : Started SpringBootTemplateApplicationTests in 14.061 seconds (process running for 18.697)
+2026-03-20T16:28:23.726+05:30  INFO 13038 --- [spring-boot-template] [main] c.in.service.CalculatorServiceImplTest   : Add Method with Positive Numbers
+2026-03-20T16:28:24.199+05:30  INFO 13038 --- [spring-boot-template] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-03-20T16:28:24.209+05:30  INFO 13038 --- [spring-boot-template] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-03-20T16:28:24.217+05:30  INFO 13038 --- [spring-boot-template] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
